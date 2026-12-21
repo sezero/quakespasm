@@ -349,6 +349,8 @@ void Hunk_Print (qboolean all)
 	sum = 0;
 	totalblocks = 0;
 
+	(void) count; // set-but-unused
+
 	h = (hunk_t *)hunk_base;
 	endlow = (hunk_t *)(hunk_base + hunk_low_used);
 	starthigh = (hunk_t *)(hunk_base + hunk_size - hunk_high_used);
