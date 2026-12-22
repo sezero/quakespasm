@@ -3,7 +3,7 @@
   ______________________________________________________________________
 
 
-  Page last edited: November 2026.
+  Page last edited: December 2026.
 
 
   1. About
@@ -232,6 +232,8 @@
   -  Fix potential memory corruption in Z_Realloc
 
   -  Spelling fixes in documentation.
+
+  -  Updates to third party code.
 
   -  Thanks to Andrei Drexler and David Harder for patches.
 

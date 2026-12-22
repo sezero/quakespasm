@@ -3,7 +3,7 @@
 <title>QuakeSpasm
 <toc>
 
-<em>Page last edited: November 2026.</em>
+<em>Page last edited: December 2026.</em>
 
 <sect>About<p>
 QuakeSpasm is a modern cross-platform Quake engine based on FitzQuake.
@@ -145,6 +145,7 @@ QuakeSpasm 0.94 has support for playing the 2021 re-release content: Copy the qu
 <itemize>
 <item> Fix potential memory corruption in Z_Realloc
 <item> Spelling fixes in documentation.
+<item> Updates to third party code.
 <item> Thanks to Andrei Drexler and David Harder for patches.
 </itemize>
 </p>
