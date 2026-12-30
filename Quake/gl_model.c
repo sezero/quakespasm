@@ -658,6 +658,7 @@ static void Mod_LoadTextures (lump_t *l)
 	byte *palette_p;
 	unsigned short colors;
 #endif
+	int skytex = 0;
 	qboolean pal;
 
 	//johnfitz -- don't return early if no textures; still need to create dummy texture
@@ -811,6 +812,11 @@ _load_texture:
 			if (!q_strncasecmp(tx->name,"sky",3)) //sky texture //also note -- was Q_strncmp, changed to match qbsp
 #endif
 			{
+				if (++skytex > 1)
+				{
+					Con_Warning("Ignored sky texture #%d\n", skytex);
+					continue;
+				}
 				if (loadmodel->bspversion == BSPVERSION_QUAKE64)
 					Sky_LoadTextureQ64 (loadmodel, tx);
 				else
